@@ -1,0 +1,72 @@
+{
+  "201": {
+    "usage_count": 3,
+    "total_length": 219,
+    "avg_length": 73.0,
+    "last_used_at": "2026-01-06T16:30:59.210377Z",
+    "records": [
+      {
+        "ts": "2026-01-06T16:27:00.026271Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 73,
+        "bleu": 0.1375,
+        "rouge": {
+          "rouge1": 0.0,
+          "rougeL": 0
+        }
+      },
+      {
+        "ts": "2026-01-06T16:28:03.628084Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 73,
+        "bleu": null,
+        "rouge": null
+      },
+      {
+        "ts": "2026-01-06T16:30:59.210377Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 73,
+        "bleu": null,
+        "rouge": null
+      }
+    ]
+  },
+  "202": {
+    "usage_count": 3,
+    "total_length": 216,
+    "avg_length": 72.0,
+    "last_used_at": "2026-01-06T16:30:59.211378Z",
+    "records": [
+      {
+        "ts": "2026-01-06T16:27:00.632591Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 72,
+        "bleu": 0.2907,
+        "rouge": {
+          "rouge1": 0.0,
+          "rougeL": 0
+        }
+      },
+      {
+        "ts": "2026-01-06T16:28:03.627014Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 72,
+        "bleu": null,
+        "rouge": null
+      },
+      {
+        "ts": "2026-01-06T16:30:59.211378Z",
+        "contact_id": 1,
+        "version": 1,
+        "length": 72,
+        "bleu": null,
+        "rouge": null
+      }
+    ]
+  }
+}
